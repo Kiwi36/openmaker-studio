@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.openai/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.log
+__pycache__/
+*.pyc
