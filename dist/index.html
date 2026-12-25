@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#181b23"><title>OpenMaker Studio — Passthrough</title><meta name="description" content="A free interactive parametric 3D-printable passthrough workbench."><link rel="stylesheet" href="style.css?v=0.1.5"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#181b23"><title>OpenMaker Studio — Passthrough</title><meta name="description" content="A free interactive parametric 3D-printable passthrough workbench."><link rel="stylesheet" href="style.css?v=0.1.5"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><link rel="icon" href="favicon.ico?v=1" sizes="any"><link rel="icon" type="image/png" sizes="96x96" href="favicon.png?v=1"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=1"></head>
 <body>
 <header class="topbar"><div class="brand"><div class="brandmark"><span></span><span></span><span></span></div><div><div class="wordmark">openmaker<span>.</span></div><small>STUDIO</small></div></div><div class="head-line"></div><div class="project"><strong>Passthrough Studio</strong><span>Web workbench · v0.1.5</span></div><div class="top-actions"><button class="button secondary" id="reset">Reset</button><button class="button secondary" id="savedBtn">My designs</button><button class="button secondary" id="save">Save design</button><button class="button accent" id="exportTop">Export STL <span class="download-symbol">↓</span></button></div></header>
 <main class="workbench">
@@ -28,7 +28,7 @@
  </div>
 </aside>
 </main>
-<footer class="bottom"><span>© 2026 KiwiLab.print · <a href="NOTICE.html">GPLv3 · Beta, no warranty</a> · <a href="openmaker-source.zip?v=0.1.5-license" download>Source code</a></span><span>Local browser geometry <i></i> Millimetres · STL</span></footer>
+<footer class="bottom"><span>© 2026 KiwiLab.print · <a href="NOTICE.html">GPLv3 · Beta, no warranty</a> · <a href="openmaker-source.zip?v=0.1.5-favicon" download>Source code</a></span><span>Local browser geometry <i></i> Millimetres · STL</span></footer>
 <dialog id="dialog"><form method="dialog"><div class="dialogtitle"><h2 id="modalTitle">Saved designs</h2><button class="icon" value="cancel" aria-label="Close">×</button></div><div id="modalContent"></div></form></dialog>
 <div id="toast" role="status" hidden></div>
 <script type="module" src="app.js?v=0.1.5"></script>
