@@ -4,8 +4,11 @@ COLOR & SURFACE EDITION
 
 A local Blender add-on. All controls are available without subscriptions.
 Python source and original icons are included. No third-party Python
-dependencies, internet calls, or paywalls. A publication license has not
-yet been selected; discuss GPL-3.0-or-later before public distribution.
+dependencies, internet calls, or paywalls. Copyright (C) 2026 KiwiLab.print
+(Kiwi36). Original add-on and included original icons: GNU GPL version 3
+(GPL-3.0-only). See LICENSE.txt and NOTICE.txt. Beta, without warranty to
+the extent permitted by applicable law. This is a legacy installable add-on,
+not yet approved by Blender Extensions.
 
 INSTALL (Blender 4.3+; 5.2 API compatibility retained)
 1. Disable/remove the older add-on in Edit > Preferences > Add-ons.
