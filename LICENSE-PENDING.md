@@ -1,5 +1,3 @@
-# Private preparation — distribution license pending
+# License decision completed
 
-The project owner has not yet selected the public license for the original OpenMaker Studio / Passthrough Studio source and assets. This package is intended for private repository preparation. It does not grant a public license. Do not publish the repository, deploy to a public URL, or distribute the original code or assets until the owner has approved the licensing terms.
-
-Bundled third-party files retain their own licenses, available in `dist/vendor/`. Three.js: MIT. Manifold: Apache-2.0. Preserve these notices.
+The project owner has selected GNU General Public License version 3 for the original software. See the repository's LICENSE and NOTICE.md. This file supersedes the earlier private-preparation note and may be deleted. Third-party notices and licenses remain in force. The deployment itself still requires the owner's approval.

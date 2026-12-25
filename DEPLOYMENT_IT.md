@@ -17,7 +17,7 @@ Una URL workers.dev può essere pubblica anche quando il repository GitHub
    README del pacchetto.
 
 ## Cloudflare
-Solo dopo aver approvato la licenza pubblica e il lancio beta:
+La GPL v3 è stata scelta. Solo dopo aver approvato il lancio beta:
 - Repository: Kiwi36/openmaker-studio
 - Project name: openmaker-studio
 - Build command: vuoto (dist/ e' gia' compilata)
@@ -30,7 +30,7 @@ Solo dopo aver approvato la licenza pubblica e il lancio beta:
   configurato: verifica il flusso di aggiornamento prima di usarlo.
 
 ## Verifiche prima della pubblicazione
-- Scegli e inserisci la licenza di distribuzione; mantieni le licenze vendor.
+- Licenza GPL v3 scelta; verifica che LICENSE, NOTICE.md e i file vendor siano presenti.
 - Ripeti la stampa fisica del Ribbon Cone rinforzato (entrambe le parti).
   Il test digitale non garantisce resistenza, scorrimento o tolleranze reali.
 - Verifica anteprima 3D, colori, texture, animazione, salvataggi locali,
@@ -40,4 +40,4 @@ Solo dopo aver approvato la licenza pubblica e il lancio beta:
   e la licenza conforme. L'addon qui e' ancora nel formato ZIP legacy.
 
 I tre file separati in release-assets sono destinati a future release o test
-privati dopo la scelta della licenza; non occorre caricarli per il sito.
+privati (aggiorna le licenze negli archivi installabili prima di distribuirli); non occorre caricarli per il sito.

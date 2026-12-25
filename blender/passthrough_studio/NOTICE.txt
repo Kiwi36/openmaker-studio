@@ -1,0 +1,1 @@
+Copyright (C) 2026 KiwiLab.print (Kiwi36). Original Blender add-on source: GPL-3.0-only. See LICENSE.txt. Beta; no warranty to the extent permitted by law.

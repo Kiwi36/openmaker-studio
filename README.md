@@ -106,9 +106,10 @@ release. Tests sample discrete poses, not continuous motion or physical
 print tolerances. Inspect each model before printing.
 
 ## Source and licenses
-The full project source is included. The project is intended to be made
-open source; the owner's public distribution license is not yet selected.
-Third-party licenses (Three.js MIT and Manifold Apache-2.0) are in vendor.
+The original software is licensed under GNU GPL version 3 (GPL-3.0-only).
+Copyright (C) 2026 KiwiLab.print (Kiwi36). See LICENSE and NOTICE.md.
+Third-party licenses and corresponding upstream source references are retained.
+The beta software comes without warranty, to the extent permitted by law.
 
 ## Repository structure
 - `dist/`: browser app, including its offline JavaScript/WASM dependencies.
@@ -117,8 +118,8 @@ Third-party licenses (Three.js MIT and Manifold Apache-2.0) are in vendor.
 - `test-*.mjs` and `tests/`: digital regression scripts and fixtures.
 - `wrangler.jsonc`: Cloudflare Workers Static Assets configuration.
 - `DEPLOYMENT_IT.md`: private preparation and eventual deployment.
-- `LICENSE-PENDING.md`: public licensing decision not yet made.
+- `LICENSE` and `NOTICE.md`: GPL v3 and third-party notices.
 
 The web source download bundled in dist contains the web edition's source,
 rather than the separate Blender add-on. No server, API key, or external
-geometry service is needed. This is a private preparation package.
+geometry service is needed. The release remains beta; public deployment requires the owner’s approval.

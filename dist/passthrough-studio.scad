@@ -1,3 +1,5 @@
+// Copyright (C) 2026 KiwiLab.print (Kiwi36). SPDX-License-Identifier: GPL-3.0-only
+// License: https://www.gnu.org/licenses/gpl-3.0.html — beta, no warranty to the extent permitted by law.
 // PASSTHROUGH STUDIO — MakerWorld edition 2.4 REINFORCED RIBBON CONE BETA
 // Based on the V5.4 fitting engine with V6-inspired Colour & Surface Lab. All dimensions in millimetres.
 // Standalone OpenSCAD, no includes or external assets.
