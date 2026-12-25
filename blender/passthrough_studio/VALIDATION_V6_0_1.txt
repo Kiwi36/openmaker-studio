@@ -1,0 +1,13 @@
+PASSTHROUGH STUDIO 6.0.1 BETA — preset cleanup
+Blender 4.3.2 background validation
+- Installed/registered updated add-on; constructed native Geometry Nodes menu.
+- Compared original V6.0 recipe definitions: all 24 remaining recipes exactly unchanged.
+- Sidebar picker and new native menu contain 24 presets + Custom.
+- Every native preset index and corresponding parameter switch value verified.
+- Diamond Twist and Counter Twist Hex absent from new menus.
+- Opened a real V6.0 .blend with Diamond Twist selected; verified current preset
+  mapping and Edit as Custom copied all geometric parameters without changing
+  fit/preview inputs. Historical embedded modifiers remain unchanged.
+- Blender 5.2 API compatibility code retained; not tested in Blender 5.2.
+This release changes preset availability, not the physical fit engine. It
+does not supersede earlier beta fit limitations or constitute a print test.

@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {DEFAULTS} from './dist/engine.js';
+import * as THREE from './dist/vendor/three.module.js';
+let message;
+globalThis.self={postMessage(value,transfers=[]){message=structuredClone(value,{transfer:transfers})}};
+await import('./dist/worker.js');
+const settings={...DEFAULTS,preset:'Petal Tower',quality:'Fine',surface:'Smooth'};
+await self.onmessage({data:{id:1,settings,shadePreview:true}});
+const shaded=message;assert.ok(shaded.result,shaded.error);
+await self.onmessage({data:{id:2,settings,shadePreview:false}});
+const plain=message;assert.ok(plain.result,plain.error);
+const source=fs.readFileSync(new URL('./dist/app.js',import.meta.url),'utf8');
+const writeSTL=new Function(source.slice(source.indexOf('function writeSTL('),source.indexOf('function exportMesh('))+';return writeSTL;')();
+for(const name of ['shell','core']){
+ const part=shaded.result[name],before=plain.result[name],draw=part.preview;
+ assert.ok(draw&&!before.preview);
+ assert.ok(Buffer.from(part.positions.buffer).equals(Buffer.from(before.positions.buffer)));
+ assert.ok(Buffer.from(part.indices.buffer).equals(Buffer.from(before.indices.buffer)));
+ const geo=new THREE.BufferGeometry();
+ geo.setAttribute('position',new THREE.BufferAttribute(draw.positions,3));
+ geo.setIndex(new THREE.BufferAttribute(draw.indices,1));
+ geo.setAttribute('normal',new THREE.BufferAttribute(draw.normals,3));
+ geo.computeBoundingBox();geo.computeBoundingSphere();
+ assert.equal(geo.getAttribute('normal').count,geo.getAttribute('position').count);
+ assert.equal(geo.getIndex().count,part.indices.length);assert.ok(Number.isFinite(geo.boundingSphere.radius));
+ geo.dispose();
+}
+const pack=m=>[{data:m.shell,dx:0},{data:m.core,dx:m.meta.spacing}];
+const stlA=Buffer.from(await writeSTL(pack(shaded.result)).arrayBuffer()),stlB=Buffer.from(await writeSTL(pack(plain.result)).arrayBuffer());
+assert.ok(stlA.equals(stlB),'STL serialization changed');
+console.log('Worker transfer, shaded Three.js buffers, software fallback and byte-identical STL verified',stlA.length,'bytes');

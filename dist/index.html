@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#181b23"><title>OpenMaker Studio — Passthrough</title><meta name="description" content="A free interactive parametric 3D-printable passthrough workbench."><link rel="stylesheet" href="style.css?v=0.1.5"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body>
+<header class="topbar"><div class="brand"><div class="brandmark"><span></span><span></span><span></span></div><div><div class="wordmark">openmaker<span>.</span></div><small>STUDIO</small></div></div><div class="head-line"></div><div class="project"><strong>Passthrough Studio</strong><span>Web workbench · v0.1.5</span></div><div class="top-actions"><button class="button secondary" id="reset">Reset</button><button class="button secondary" id="savedBtn">My designs</button><button class="button secondary" id="save">Save design</button><button class="button accent" id="exportTop">Export STL <span class="download-symbol">↓</span></button></div></header>
+<main class="workbench">
+<aside class="left panel">
+ <div class="panel-header"><div><h2>Design lab</h2><p>Configure your own passthrough</p></div></div>
+ <nav class="tabs" aria-label="Design sections"><button data-tab="design" class="selected">Shape</button><button data-tab="surface">Surface</button><button data-tab="colour">Colour</button></nav>
+ <div id="tabContent" class="tab-content"></div>
+ <div class="panel-footer"><span class="dot" id="statusDot"></span><span id="status">Starting geometry engine…</span></div>
+</aside>
+<section class="viewport" aria-label="3D model viewport">
+ <div id="scene"></div>
+ <div class="view-top"><div class="model-name"><span class="kicker">ACTIVE MODEL</span><strong id="activeName">Ribbon Cone</strong><span id="activeDescription">Helical Ribs · two independent parts</span></div><div class="view-tools"><button data-view="iso" class="on">3D</button><button data-view="front">Front</button><button data-view="top">Top</button><button id="fit">Fit</button></div></div>
+ <div id="busy" class="busy" hidden><div class="spinner"></div> Rebuilding geometry…</div>
+ <div id="error" class="error" hidden></div>
+ <div class="orientation"><span class="axis z">Z</span><span class="axis x">X</span><span class="axis y">Y</span></div>
+ <div class="view-bottom"><div class="view-caption">Drag to orbit · scroll to zoom</div><div class="motion-panel"><div class="motion-top"><div class="mode-switch"><button id="assembled" class="on">Assembly</button><button id="print">Print layout</button></div><button id="play" class="play" title="Play screw animation">▶ Play</button></div><div class="range-control"><span>−100%</span><input id="position" type="range" min="-100" max="100" step="1" value="44" aria-label="Assembly position"><span id="positionLabel">44%</span></div></div></div>
+</section>
+<aside class="right panel">
+ <div class="panel-header"><div><h2>Model inspector</h2><p>Fit, preview and export</p></div></div>
+ <div class="right-content">
+ <section class="section"><h3>Components</h3><div class="component"><span id="shellSwatch" class="part-swatch"></span><div><strong>Outer shell</strong><small id="shellInfo">—</small></div><label class="switch" title="Show shell"><input id="showShell" type="checkbox" checked><i></i></label></div><div class="component"><span id="coreSwatch" class="part-swatch"></span><div><strong>Sliding core</strong><small id="coreInfo">—</small></div><label class="switch" title="Show core"><input id="showCore" type="checkbox" checked><i></i></label></div><div class="small-pair"><button id="shellOnly">Shell only</button><button id="coreOnly">Core only</button><button id="both">Both</button></div></section>
+ <section class="section"><h3>Fit & clearance</h3><div id="fitControls"></div><div class="field"><label for="registration">Entry registration</label><select id="registration"></select></div><label class="checkrow"><input id="flip" type="checkbox"> Flip core orientation</label></section>
+ <section class="section validation-section" aria-label="Printability check"><h3>Printability check</h3><div id="validationSummary" class="validation-status pending" role="status">Waiting for geometry</div><ul id="validationMessages" class="validation-messages"></ul><div id="motionSummary" class="motion-summary" aria-live="polite">Motion not tested. Check the sliding fit before printing.</div><button id="testMotion" class="full" disabled>Run motion test</button><label class="checkrow safe-export"><input id="safeExport" type="checkbox" checked> Safe export (test Custom / block issues)</label><p class="hint">Custom designs require a motion test in Safe mode. Sampled checks do not certify physical fit or wall thickness. Uncheck Safe export for Expert mode.</p></section>
+ <section class="section metrics"><h3>Model details</h3><div><span>Height</span><b id="mHeight">—</b></div><div><span>Effective twist</span><b id="mTwist">—</b></div><div><span>Triangles</span><b id="mFaces">—</b></div><div><span>Mesh check</span><b id="mCheck">—</b></div><div><span>Web gap allowance</span><b id="mMargin">—</b></div></section>
+ <section class="section export-section"><h3>Export</h3><button class="accent full" id="exportBoth">Download combined STL</button><div class="export-grid"><button id="exportShell">Shell STL</button><button id="exportCore">Core STL</button></div><button class="full text-action" id="exportScad">Download configured SCAD <span>↓</span></button><p class="note">Inspect STL in your slicer; print a fit sample for custom designs.</p></section>
+ </div>
+</aside>
+</main>
+<footer class="bottom"><span>OpenMaker Studio · <a href="openmaker-source.zip?v=0.1.5" download>Source code</a></span><span>Local browser geometry <i></i> Millimetres · STL</span></footer>
+<dialog id="dialog"><form method="dialog"><div class="dialogtitle"><h2 id="modalTitle">Saved designs</h2><button class="icon" value="cancel" aria-label="Close">×</button></div><div id="modalContent"></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js?v=0.1.5"></script>
+</body></html>

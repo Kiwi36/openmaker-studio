@@ -1,0 +1,1226 @@
+[
+  {
+    "id": 0,
+    "shape": "CYLINDER",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 28,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644444,
+        "tiny_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 25136.930198,
+        "tiny_triangles": 390
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 1,
+    "shape": "CYLINDER",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 39547.294078,
+        "tiny_triangles": 24,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 2,
+    "shape": "CYLINDER",
+    "case": "mixed_012_120",
+    "requested": {
+      "Height": 34.0,
+      "Lobes": 3,
+      "Lobe Shape": 0,
+      "Twist": 120,
+      "True Clearance": 0.12,
+      "Mean Radius": 9.0,
+      "Lobe Depth": 2.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 120,
+    "effective_outer_twist": 0.0,
+    "checks": 22,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 9285.719639,
+        "tiny_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 8256.020306,
+        "tiny_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 3,
+    "shape": "CONE",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 10392.610987,
+        "tiny_triangles": 4,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 10441.854356,
+        "tiny_triangles": 415,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 4,
+    "shape": "CONE",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 12053.192649,
+        "tiny_triangles": 5,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 18331.576396,
+        "tiny_triangles": 28,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 5,
+    "shape": "CONE",
+    "case": "mixed_012_120",
+    "requested": {
+      "Height": 42.0,
+      "Lobes": 6,
+      "Lobe Shape": 1,
+      "Twist": -132,
+      "True Clearance": 1.2,
+      "Mean Radius": 12.0,
+      "Lobe Depth": 4.5,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -132,
+    "effective_outer_twist": 0.0,
+    "checks": 20,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 13944.844406,
+        "tiny_triangles": 21,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 12365.184348,
+        "tiny_triangles": 756,
+        "zero_area_triangles": 16
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 6,
+    "shape": "BARREL",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 34298.044637,
+        "tiny_triangles": 392,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 7,
+    "shape": "BARREL",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 54130.420312,
+        "tiny_triangles": 24,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 9,
+    "shape": "HOURGLASS",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 16668.483075,
+        "tiny_triangles": 408,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 10,
+    "shape": "HOURGLASS",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14356.336706,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 26586.880992,
+        "tiny_triangles": 24,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 11,
+    "shape": "HOURGLASS",
+    "case": "mixed_012_120",
+    "requested": {
+      "Height": 58.0,
+      "Lobes": 2,
+      "Lobe Shape": 1,
+      "Twist": -156,
+      "True Clearance": 1.2,
+      "Mean Radius": 9.0,
+      "Lobe Depth": 2.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": -156,
+    "effective_outer_twist": 0.0,
+    "checks": 12,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 13396.903614,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 10313.420788,
+        "tiny_triangles": 248,
+        "zero_area_triangles": 8
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 12,
+    "shape": "TRIANGLE",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 3
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 48734.222349,
+        "tiny_triangles": 392,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 13,
+    "shape": "TRIANGLE",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 3
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 77110.659148,
+        "tiny_triangles": 23,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 14,
+    "shape": "TRIANGLE",
+    "case": "mixed_012_120",
+    "requested": {
+      "Height": 34.0,
+      "Lobes": 8,
+      "Lobe Shape": 0,
+      "Twist": 168,
+      "True Clearance": 0.12,
+      "Mean Radius": 12.0,
+      "Lobe Depth": 4.5,
+      "Outer Twist": 0.0,
+      "Outer Sides": 3
+    },
+    "effective_twist": 168,
+    "effective_outer_twist": 0.0,
+    "checks": 24,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 15385.784726,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 51312.518444,
+        "tiny_triangles": 1,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 15,
+    "shape": "SQUARE",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 35381.565286,
+        "tiny_triangles": 393,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 16,
+    "shape": "SQUARE",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 55855.222913,
+        "tiny_triangles": 25,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 18,
+    "shape": "HEXAGON",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 6
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 28992.896621,
+        "tiny_triangles": 392,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 19,
+    "shape": "HEXAGON",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 6
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 45685.417708,
+        "tiny_triangles": 23,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 20,
+    "shape": "HEXAGON",
+    "case": "mixed_012_120",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 6,
+      "Lobe Shape": 0,
+      "Twist": 192,
+      "True Clearance": 0.12,
+      "Mean Radius": 9.0,
+      "Lobe Depth": 2.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 6
+    },
+    "effective_twist": 192,
+    "effective_outer_twist": 0.0,
+    "checks": 20,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 13656.78021,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 14652.348171,
+        "tiny_triangles": 592,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 21,
+    "shape": "OCTAGON",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 8
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 27197.305987,
+        "tiny_triangles": 394,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 22,
+    "shape": "OCTAGON",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 8
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 42827.106525,
+        "tiny_triangles": 23,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 24,
+    "shape": "OVAL",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 40508.629225,
+        "tiny_triangles": 394,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 25,
+    "shape": "OVAL",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 0.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 64016.743266,
+        "tiny_triangles": 30,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 27,
+    "shape": "TWISTED_PRISM",
+    "case": "classic_045",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": 90.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 90.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": 90.0,
+    "effective_outer_twist": 90.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 11302.644632,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 35206.339286,
+        "tiny_triangles": 394,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 28,
+    "shape": "TWISTED_PRISM",
+    "case": "petal_080",
+    "requested": {
+      "Height": 54.0,
+      "Lobes": 5,
+      "Lobe Shape": 1,
+      "Twist": -155.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 10.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": 90.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -155.0,
+    "effective_outer_twist": 90.0,
+    "checks": 18,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14417.311357,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 55576.19565,
+        "tiny_triangles": 25,
+        "zero_area_triangles": 14
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 30,
+    "shape": "CYLINDER",
+    "case": "limit_short_high_twist",
+    "requested": {
+      "Height": 10.0,
+      "Lobes": 2,
+      "Lobe Shape": 0,
+      "Twist": 360.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 6.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 163.7022271802352,
+    "effective_outer_twist": 0.0,
+    "checks": 12,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 2571.487891,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 5078.022492,
+        "tiny_triangles": 195,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 31,
+    "shape": "SQUARE",
+    "case": "limit_tall_max_radius",
+    "requested": {
+      "Height": 150.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": -360.0,
+      "True Clearance": 1.2,
+      "Mean Radius": 30.0,
+      "Lobe Depth": 6.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -360.0,
+    "effective_outer_twist": 0.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 432470.248869,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 694605.503098,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": [
+      "Tip Radius 47.20 -> 40.00 mm (existing limit)",
+      "Middle Radius 47.20 -> 45.00 mm (existing limit)"
+    ]
+  },
+  {
+    "id": 32,
+    "shape": "HEXAGON",
+    "case": "limit_many_shallow_classic",
+    "requested": {
+      "Height": 50.0,
+      "Lobes": 10,
+      "Lobe Shape": 0,
+      "Twist": 360.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 22.0,
+      "Lobe Depth": 0.5,
+      "Outer Twist": 0.0,
+      "Outer Sides": 6
+    },
+    "effective_twist": 140.4,
+    "effective_outer_twist": 0.0,
+    "checks": 28,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 74914.679971,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 27612.038902,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 33,
+    "shape": "OCTAGON",
+    "case": "limit_many_shallow_petal",
+    "requested": {
+      "Height": 40.0,
+      "Lobes": 10,
+      "Lobe Shape": 1,
+      "Twist": -360.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 24.0,
+      "Lobe Depth": 0.5,
+      "Outer Twist": 0.0,
+      "Outer Sides": 8
+    },
+    "effective_twist": -109.8,
+    "effective_outer_twist": 0.0,
+    "checks": 28,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 72282.500597,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 30089.411162,
+        "tiny_triangles": 1812,
+        "zero_area_triangles": 1088
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 34,
+    "shape": "TWISTED_PRISM",
+    "case": "limit_short_petal",
+    "requested": {
+      "Height": 10.0,
+      "Lobes": 3,
+      "Lobe Shape": 1,
+      "Twist": -360.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 6.0,
+      "Outer Twist": 90.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -163.7022271802352,
+    "effective_outer_twist": 90.0,
+    "checks": 14,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 1960.978034,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 9317.041323,
+        "tiny_triangles": 372,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 35,
+    "shape": "HOURGLASS",
+    "case": "limit_min_clearance_deep",
+    "requested": {
+      "Height": 35.0,
+      "Lobes": 10,
+      "Lobe Shape": 1,
+      "Twist": 200.0,
+      "True Clearance": 0.12,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 6.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 200.0,
+    "effective_outer_twist": 0.0,
+    "checks": 28,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 6740.727167,
+        "tiny_triangles": 52,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 17381.647304,
+        "tiny_triangles": 112,
+        "zero_area_triangles": 4
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 36,
+    "shape": "OVAL",
+    "case": "limit_radius_ratio_manual",
+    "requested": {
+      "Height": 52.0,
+      "Lobes": 6,
+      "Lobe Shape": 1,
+      "Twist": -180.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 16.0,
+      "Lobe Depth": 4.0,
+      "Outer Twist": 180.0,
+      "Outer Sides": 4
+    },
+    "effective_twist": -180.0,
+    "effective_outer_twist": 180.0,
+    "checks": 20,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 36223.484573,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 165507.655242,
+        "tiny_triangles": 765,
+        "zero_area_triangles": 32
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 37,
+    "shape": "TRIANGLE",
+    "case": "limit_manual_taper",
+    "requested": {
+      "Height": 55.0,
+      "Lobes": 4,
+      "Lobe Shape": 0,
+      "Twist": -180.0,
+      "True Clearance": 0.45,
+      "Mean Radius": 11.0,
+      "Lobe Depth": 5.0,
+      "Outer Twist": -180.0,
+      "Outer Sides": 3
+    },
+    "effective_twist": -180.0,
+    "effective_outer_twist": -180.0,
+    "checks": 16,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 16604.709143,
+        "tiny_triangles": 36,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 10429.241369,
+        "tiny_triangles": 395,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 38,
+    "shape": "CONE",
+    "case": "limit_low_depth_high_clearance",
+    "requested": {
+      "Height": 75.0,
+      "Lobes": 2,
+      "Lobe Shape": 1,
+      "Twist": 0.0,
+      "True Clearance": 1.2,
+      "Mean Radius": 8.0,
+      "Lobe Depth": 0.5,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 0.0,
+    "effective_outer_twist": 0.0,
+    "checks": 12,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 14931.184561,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 7164.631212,
+        "tiny_triangles": 241,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  {
+    "id": 39,
+    "shape": "BARREL",
+    "case": "limit_max_twist_spread",
+    "requested": {
+      "Height": 90.0,
+      "Lobes": 7,
+      "Lobe Shape": 0,
+      "Twist": 360.0,
+      "True Clearance": 0.8,
+      "Mean Radius": 12.0,
+      "Lobe Depth": 6.0,
+      "Outer Twist": 0.0,
+      "Outer Sides": 0
+    },
+    "effective_twist": 360.0,
+    "effective_outer_twist": 0.0,
+    "checks": 22,
+    "quality": [
+      {
+        "bad_edges": 0,
+        "signed_volume": 45788.902022,
+        "tiny_triangles": 0,
+        "zero_area_triangles": 0
+      },
+      {
+        "bad_edges": 0,
+        "signed_volume": 99304.866181,
+        "tiny_triangles": 1362,
+        "zero_area_triangles": 0
+      }
+    ],
+    "failures": [],
+    "notes": []
+  }
+]

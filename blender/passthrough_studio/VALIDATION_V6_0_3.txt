@@ -1,0 +1,9 @@
+PASSTHROUGH STUDIO 6.0.3 — REINFORCED RIBBON CONE
+Physical feedback: original shell upper fins broke in use.
+New preset: Tip Radius 7.0 mm instead of 1.5 mm. Other preset values
+unchanged. Actual native Geometry Nodes recipe values checked for both
+old (1.5 mm) and new (7.0 mm) embedded modifiers.
+Blender 4.3.2 headless: new Ribbon Cone evaluated print mesh:
+240030 vertices, 450969 faces, 2 connected components, 0 non-manifold edges.
+Physical strength and sliding-fit retest required. Matching core changes;
+regenerate and print both components together. Blender 5.2 not retested.

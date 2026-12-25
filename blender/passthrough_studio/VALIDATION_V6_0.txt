@@ -1,0 +1,48 @@
+PASSTHROUGH STUDIO 6.0 BETA — VALIDATION
+Environment: Blender 4.3.2, background/headless. The existing typed
+modifier-input compatibility path from V5.4 is retained for Blender 5.2
+but not directly exercised in 5.2. Sidebar drawing, interactive visual
+appearance and physical printing have not been tested on the user's PC.
+
+Nine real evaluated mesh configurations (Custom, default dimensions,
+Classic lobes, clearance 0.45 mm) were checked for manifold edges,
+positive oriented volume and materials. All nine passed these checks.
+Surface changes reduced volume relative to Smooth; shell/core-only
+toggles left the other piece's face count unchanged.
+
+Six sampled BVH overlap checks per tested pattern: travel -60%, 0%,
++60%, with the core upright and flipped. 24 sampled poses in total
+for Smooth, Helical ribs, Diamond weave, and Scale grooves. No overlaps
+were detected. Other textures were checked for mesh topology, not for
+motion; the V5.4 helical fit law is unchanged. All new textures still
+require print/slicer verification, especially different presets,
+Petal, small or thin profiles, and extreme values.
+
+Registered and unregistered the add-on; created generator; applied
+a palette; selected Surface Style; selected Ribbon Cone, copied to
+Custom, chose Cylinder, applied Lilac Mist and Silk. Material sockets,
+colour values, finish values, and 6 shader drivers per material exist.
+No rendered shader or exact Blender 5.2 UI check. Historical V5.4
+validation files are included for reference, not as V6 test results.
+
+Raw run:
+Passthrough Studio V6.0 added as a new independent object. Edit controls in Modifier Properties. Turn OFF Assembled Preview before exporting.
+Info: Generator created. Edit it in the Passthrough sidebar or Modifiers.
+Smooth style 0 verts 181298 faces 346117 bad edges 0 volume 18212.7 material faces {'shell': 210445, 'core': 135672} overlap [0, 0, 0, 0, 0, 0] seconds 7.3
+Helical ribs style 1 verts 179706 faces 341825 bad edges 0 volume 17699.3 material faces {'shell': 206381, 'core': 135444} overlap [0, 0, 0, 0, 0, 0] seconds 10.3
+Flow waves style 2 verts 179858 faces 341877 bad edges 0 volume 17699.0 material faces {'shell': 206261, 'core': 135616} overlap [] seconds 5.5
+Fluted facets style 3 verts 179026 faces 340429 bad edges 0 volume 17527.03 material faces {'shell': 205065, 'core': 135364} overlap [] seconds 5.1
+Diamond weave style 4 verts 180109 faces 341255 bad edges 0 volume 17590.41 material faces {'shell': 205663, 'core': 135592} overlap [0, 0, 0, 0, 0, 0] seconds 7.1
+Scale grooves style 5 verts 181258 faces 343781 bad edges 0 volume 17839.66 material faces {'shell': 208029, 'core': 135752} overlap [0, 0, 0, 0, 0, 0] seconds 5.4
+Hammered style 6 verts 178792 faces 340552 bad edges 0 volume 17525.02 material faces {'shell': 205212, 'core': 135340} overlap [] seconds 5.5
+Ribbed shell only style 1 verts 179536 faces 342053 bad edges 0 volume 17808.56 material faces {'shell': 206381, 'core': 135672} overlap [] seconds 6.0
+Ribbed core only style 1 verts 181468 faces 345889 bad edges 0 volume 18103.43 material faces {'shell': 210445, 'core': 135444} overlap [] seconds 6.6
+Info: Ribbon Cone copied to Custom; design sliders are now editable.
+Info: Cylinder applied; exterior sliders remain editable.
+MATERIAL Shell Material [0.17464740574359894, 0.13013647496700287, 0.3915724754333496, 1.0] 0.23000000417232513 0.3199999928474426 drivers 6
+MATERIAL Core Material [0.5149176716804504, 0.7605245113372803, 0.5840784311294556, 1.0] 0.3799999952316284 0.07999999821186066 drivers 6
+TEST FINISHED
+Blender 4.3.2
+
+Blender quit
+Error: Not freed memory blocks: 128, total unfreed memory 0.237305 MB

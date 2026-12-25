@@ -1,0 +1,19 @@
+export const presets = {"Ribbon Cone":[75.0,4,5.0,8.0,2.2,210.0,7.0,8.575,false,50.0,1.0,0,0.45,0.5,1.1,0,1.0,0.0,0.0,0.0],"Petal Bloom":[55.0,6,6.0,8.0,2.8,150.0,17.25,17.25,false,50.0,1.0,1,0.45,0.5,1.0,0,1.0,0.18,0.0,0.0],"Flower Hourglass":[45.0,8,5.5,10.0,2.5,100.0,18.45,8.4,true,50.0,1.4,0,0.45,0.5,1.5,0,1.0,0.18,0.0,0.0],"Rectangular Spiral":[60.0,6,5.5,10.0,1.8,150.0,16.8,11.5,true,50.0,1.6,0,0.45,0.5,1.2,4,1.15,0.12,0.0,0.0],"Triangle Twist":[55.0,3,4.5,9.0,2.2,-145.0,12.0,11.0,true,58.0,1.2,0,0.45,0.5,1.25,3,1.0,0.28,15.0,80.0],"Red Vortex":[65.0,3,5.0,10.0,2.7,220.0,18.15,12.5,true,50.0,1.2,0,0.45,0.5,0.8,0,1.0,0.18,0.0,0.0],"Cypress Cone":[90.0,7,4.5,9.0,2.2,270.0,1.5,8.825,false,50.0,1.0,0,0.45,0.5,1.35,0,1.0,0.18,0.0,0.0],"Mini Pyramid":[35.0,4,5.5,10.0,2.4,120.0,1.6,9.975,false,50.0,1.0,0,0.45,0.5,1.25,4,1.0,0.04,0.0,0.0],"Petal Tower":[78.0,5,6.0,10.0,3.0,200.0,19.45,14.4,true,50.0,1.25,1,0.35,0.8,1.0,0,1.0,0.18,0.0,0.0],"Lotus Cone":[62.0,6,6.0,8.0,2.7,-220.0,1.5,9.325,false,50.0,1.0,1,0.5,0.7,1.0,0,1.0,0.18,0.0,0.0],"Octagon Spool":[44.0,8,6.0,10.0,3.2,115.0,19.65,9.2,true,50.0,1.8,1,0.58,0.55,1.0,8,1.0,0.06,0.0,0.0],"Double Helix":[65.0,2,5.5,10.0,2.7,300.0,18.65,11.8,true,50.0,1.3,0,0.45,0.5,0.75,0,1.0,0.18,0.0,0.0],"Pocket Twister":[28.0,4,3.5,8.0,2.2,85.0,14.15,10.9,true,50.0,1.1,0,0.45,0.5,0.9,0,1.0,0.18,0.0,0.0],"Dodecagon Column":[74.0,5,4.5,12.0,3.0,-110.0,19.95,15.5,true,50.0,1.1,0,0.45,0.5,1.35,12,1.0,0.05,0.0,35.0],"Off-Center Hourglass":[66.0,5,5.5,10.0,2.8,-150.0,18.75,8.5,true,27.0,2.0,0,0.45,0.5,1.3,0,1.0,0.18,0.0,0.0],"Petal Scepter":[72.0,4,6.0,8.0,2.8,100.0,22.0,8.4,true,30.0,1.55,1,0.3,0.8,1.0,0,1.0,0.18,0.0,0.0],"Pentagon Pearl":[50.0,5,4.5,9.0,2.7,100.0,13.9,19.5,true,55.0,0.9,1,0.65,0.85,1.0,5,1.3,0.65,0.0,35.0],"Round Barrel":[57.0,5,5.5,10.0,2.5,145.0,15.6,23.3,true,48.0,1.0,0,0.45,0.5,1.05,0,1.0,0.18,0.0,0.0],"Petal Crown":[38.0,10,5.5,10.0,2.7,70.0,18.65,12.5,true,50.0,1.45,1,0.72,0.55,1.0,0,1.0,0.18,0.0,0.0],"Needle Spiral":[95.0,3,5.5,8.5,2.5,-320.0,1.0,8.975,false,50.0,1.0,0,0.45,0.5,1.12,0,1.0,0.18,0.0,0.0],"Trilobe Petal":[52.0,3,5.5,8.5,2.8,-120.0,16.8,12.2,true,50.0,1.1,1,0.75,0.85,1.0,0,1.0,0.18,0.0,0.0],"Starburst":[58.0,10,5.5,12.0,3.2,200.0,21.15,14.5,true,50.0,1.35,0,0.45,0.5,2.2,0,1.0,0.18,0.0,0.0],"Oval Ribbon":[66.0,4,5.5,10.0,2.8,180.0,18.75,10.5,true,60.0,1.45,1,0.48,0.65,1.0,4,1.65,0.85,0.0,-45.0],"Reverse Flare":[55.0,7,5.0,10.0,2.4,-100.0,25.0,12.5,true,24.0,1.5,0,0.45,0.5,1.2,0,1.0,0.18,0.0,0.0]};
+
+// Hidden compatibility recipes for previously saved designs. Never list these in the preset menu.
+const retiredPresets = {"Counter Twist Hex":[64.0,6,5.0,10.0,2.8,160.0,18.25,14.2,true,50.0,1.2,0,0.45,0.5,1.2,6,1.0,0.08,0.0,-95.0],"Diamond Twist":[58.0,4,5.0,10.0,2.8,-170.0,15.6,10.8,true,60.0,1.35,0,0.45,0.5,1.45,4,0.8,0.18,45.0,130.0]};
+export function presetToCustom(settings, recipe=presets[settings.preset] || retiredPresets[settings.preset]){
+  if(!recipe)return settings;
+  const p=recipe;
+  return {...settings,preset:'Custom',base:'Freeform',height:p[0],lobes:p[1],depth:p[2],mean:p[3],wall:p[4],twist:p[5],tip:p[6],middle:p[7],smooth:p[8],waist:p[9],curve:p[10],lobeShape:p[11]===1?'Petal':'Classic',stem:p[12],head:p[13],sharp:p[14],sides:p[15],aspect:p[16],rounding:p[17],outerRotation:p[18],outerTwist:p[19]};
+}
+export function normalizeRetiredPreset(settings){
+  return Object.hasOwn(retiredPresets,settings.preset)?presetToCustom(settings,retiredPresets[settings.preset]):settings;
+}
+
+// Stored designs from before the reinforced tip keep their original shape.
+const originalRibbonCone = [75.0,4,5.0,8.0,2.2,210.0,1.5,8.575,false,50.0,1.0,0,0.45,0.5,1.1,0,1.0,0.0,0.0,0.0];
+export const RECIPE_REVISION=2;
+export function normalizeSavedPreset(settings,revision){
+  return settings.preset==='Ribbon Cone' && (!revision || revision<RECIPE_REVISION) ? presetToCustom(settings,originalRibbonCone) : normalizeRetiredPreset(settings);
+}

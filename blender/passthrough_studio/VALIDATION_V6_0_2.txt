@@ -1,0 +1,11 @@
+Passthrough Studio 6.0.2 — Printability Check
+Blender 4.3.2 headless: registered add-on, 24 presets unchanged.
+Parameter-warning positive controls: low clearance, limited inner and outer
+twist, deep relief/thin requested wall, directional mode.
+Mesh-check positive/negative controls: two disconnected closed cubes
+(expected 2 valid components), open triangle (3 non-manifold edges).
+Instantiated a real generator and tested low-clearance warning, restored
+default clearance, ran evaluated print-mesh operator: 2 closed components.
+No geometry changes, no automatic mesh edits, no STL blocking in Blender.
+Motion testing is provided on the website, not Blender or OpenSCAD.
+Blender 5.2 and physical fit were not re-tested for this release.

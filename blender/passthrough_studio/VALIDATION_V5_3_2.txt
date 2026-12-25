@@ -1,0 +1,51 @@
+PASSTHROUGH STUDIO 5.3.2 — VERIFICA GEOMETRICA
+Ambiente di test: Blender 4.3.2 in background (compatibilità 5.2 mantenuta nel codice, non testata in questo ambiente).
+
+True Clearance = 0,45 mm; Entry Chamfer = default; Bidirectional Mode = ON.
+Mesh effettive generate dai Geometry Nodes, con booleane e triangolazione originali.
+BVH: intersezioni fra triangoli del nucleo e del guscio a posizioni lungo il moto elicoidale.
+Posizioni assiali normalizzate per fase 0: -99%, -75%, -50%, -25%, 0%, +25%, +50%, +75%, +99%.
+Per tutte le altre registrazioni dei lobi: -75%, 0%, +75%; Diamond Twist: tutte e nove.
+Ogni test è ripetuto con il nucleo normale e capovolto.
+Controllo dei bordi: ogni lato della mesh triangolata condiviso da due triangoli.
+
+Preset | Posizioni testate | Collisioni | Bordi irregolari (core/shell)
+-------------------------------------------------------------------------
+Custom                   |  36 |   0 | 0/0
+Ribbon Cone              |  36 |   0 | 0/0
+Petal Bloom              |  48 |   0 | 0/0
+Flower Hourglass         |  60 |   0 | 0/0
+Rectangular Spiral       |  48 |   0 | 0/0
+Triangle Twist           |  30 |   0 | 0/0
+Red Vortex               |  30 |   0 | 0/0
+Cypress Cone             |  54 |   0 | 0/0
+Mini Pyramid             |  36 |   0 | 0/0
+Petal Tower              |  42 |   0 | 0/0
+Lotus Cone               |  48 |   0 | 0/0
+Counter Twist Hex        |  48 |   0 | 0/0
+Octagon Spool            |  60 |   0 | 0/0
+Double Helix             |  24 |   0 | 0/0
+Pocket Twister           |  36 |   0 | 0/0
+Dodecagon Column         |  42 |   0 | 0/0
+Off-Center Hourglass     |  42 |   0 | 0/0
+Petal Scepter            |  36 |   0 | 0/0
+Pentagon Pearl           |  42 |   0 | 0/0
+Round Barrel             |  42 |   0 | 0/0
+Petal Crown              |  72 |   0 | 0/0
+Needle Spiral            |  30 |   0 | 0/0
+Diamond Twist            |  72 |   0 | 0/0
+Trilobe Petal            |  30 |   0 | 0/0
+Starburst                |  72 |   0 | 0/0
+Oval Ribbon              |  36 |   0 | 0/0
+Reverse Flare            |  54 |   0 | 0/0
+
+Totale: 26 preset + Custom predefinito; 1206 pose; 0 collisioni rilevate.
+Diamond Twist 5.3.1 (0,45 mm): 36/72 pose con collisioni (fasi 1 e 3, 90° e 270°).
+Diamond Twist 5.3.2 (0,45 mm): 0/72 pose con collisioni.
+Diamond Twist 5.3.2 (0,80 mm): 0/72 pose con collisioni.
+Edge check 0/0 anche a 0,80 mm per Diamond Twist.
+Test registrazione add-on, creazione generatore, scelta preset e Copy to Custom: PASS.
+
+Limiti: test a posizioni campionate, non una prova fisica di stampa né una verifica continua delle collisioni.
+Non certifica tutte le combinazioni dei cursori modificati manualmente o tutte le tolleranze.
+Usare la clearance calibrata per la propria stampante e verificare una stampa reale.

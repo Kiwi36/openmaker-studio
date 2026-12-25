@@ -1,0 +1,89 @@
+PASSTHROUGH STUDIO 5.4 — RISULTATI DELLA VERIFICA
+Ambiente: Blender 4.3.2 in background; API legacy verificata. API tipizzata 5.2 mantenuta e simulata, non eseguita in Blender 5.2.
+
+Controlli sui parametri (non sono mesh stampate o prove di collisione):
+1188 applicazioni delle 11 scelte (10 forme + Freeform), con combinazioni di raggio, profondità, clearance e spessore.
+12960 combinazioni numeriche dei guardrail (altezze 10/50/150; lobi 2/6/10; Classic/Petal; profondità 0.5/6; raggio 8/30; twist -360/0/+360; clearance .12/.8/1.2; parete 1.8/10; 10 base).
+Limiti attivati: 4920 richieste di twist interno, 306 twist esterni, 3078 ricette con raggi ridotti ai limiti esistenti.
+Verificato che la forma base non modifica elica, altezza, parete di base, clearance, direzione e preview.
+Registrazione add-on, esecuzione dei 26 preset e Copy to Custom, tutte le 11 scelte di Base Shape, modifica successiva degli slider: PASS.
+API compatibilità: simulazioni legacy/5.2 per le 11 scelte, avvisi dei limiti e protezione degli input ad attributo: PASS.
+
+I 26 preset, l’algoritmo elicoidale, le booleane e i guardrail della V5.3.2 sono IDENTICI dopo sostituzione delle etichette e rimozione dell’opzione nuova Clean Numerical Seams (OFF di default).
+La precedente verifica reale (26 preset + Custom, 1206 pose; Diamond Twist 72 ulteriori a 0.8 mm) è documentata nel file VALIDATION_V5_3_2.txt.
+
+V5.4: 35 configurazioni reali completate, 646 pose di collisione campionate. 0 configurazioni con errori, collisioni o difetti dei bordi/volume.
+Ogni test verifica il nucleo nella posizione normale e capovolta. A fase zero si campiona il moto in ambo i versi; si provano anche tutte le registrazioni angolari dei lobi.
+Primi casi eseguiti con 5+3 pose per fase; successivi con 5 pose canoniche e una per ciascuna fase alternativa.
+Il test BVH usa le mesh effettive triangolate. Incidenza 2 per ogni bordo; volume orientato positivo.
+Triangoli sotto 5e-10 mm² o esattamente collineari sono conteggiati separatamente: possibili residui numerici di booleane/triangolazione; il controllo dei bordi da solo non certifica la stampabilità.
+
+ID | Forma | Caso | Lobi | Lobe Shape | Clearance | Twist richiesto->effettivo | Pose | Collisioni | Bordi core/shell | Tiny/zero core+shell | Stato
+-------------------------------------------------------------------------------------------------------------------------------------------------
+00 | CYLINDER       | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  28 |   0 | 0/0 | 390/N/A | PASS FIT/BORDI
+01 | CYLINDER       | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 24/14 | PASS FIT/BORDI
+02 | CYLINDER       | mixed_012_120                    | 3 | Classic | 0.12 |   120.0-> 120.0 |  22 |   0 | 0/0 | 0/N/A | PASS FIT/BORDI
+03 | CONE           | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 419/0 | PASS FIT/BORDI
+04 | CONE           | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 33/14 | PASS FIT/BORDI
+05 | CONE           | mixed_012_120                    | 6 | Petal | 1.20 |  -132.0->-132.0 |  20 |   0 | 0/0 | 777/16 | PASS FIT/BORDI
+06 | BARREL         | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 392/0 | PASS FIT/BORDI
+07 | BARREL         | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 24/14 | PASS FIT/BORDI
+09 | HOURGLASS      | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 408/0 | PASS FIT/BORDI
+10 | HOURGLASS      | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 24/14 | PASS FIT/BORDI
+11 | HOURGLASS      | mixed_012_120                    | 2 | Petal | 1.20 |  -156.0->-156.0 |  12 |   0 | 0/0 | 248/8 | PASS FIT/BORDI
+12 | TRIANGLE       | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 392/0 | PASS FIT/BORDI
+13 | TRIANGLE       | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 23/14 | PASS FIT/BORDI
+14 | TRIANGLE       | mixed_012_120                    | 8 | Classic | 0.12 |   168.0-> 168.0 |  24 |   0 | 0/0 | 1/0 | PASS FIT/BORDI
+15 | SQUARE         | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 393/0 | PASS FIT/BORDI
+16 | SQUARE         | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 25/14 | PASS FIT/BORDI
+18 | HEXAGON        | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 392/0 | PASS FIT/BORDI
+19 | HEXAGON        | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 23/14 | PASS FIT/BORDI
+20 | HEXAGON        | mixed_012_120                    | 6 | Classic | 0.12 |   192.0-> 192.0 |  20 |   0 | 0/0 | 592/0 | PASS FIT/BORDI
+21 | OCTAGON        | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 394/0 | PASS FIT/BORDI
+22 | OCTAGON        | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 23/14 | PASS FIT/BORDI
+24 | OVAL           | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 394/0 | PASS FIT/BORDI
+25 | OVAL           | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 30/14 | PASS FIT/BORDI
+27 | TWISTED_PRISM  | classic_045                      | 4 | Classic | 0.45 |    90.0->  90.0 |  16 |   0 | 0/0 | 394/0 | PASS FIT/BORDI
+28 | TWISTED_PRISM  | petal_080                        | 5 | Petal | 0.80 |  -155.0->-155.0 |  18 |   0 | 0/0 | 25/14 | PASS FIT/BORDI
+30 | CYLINDER       | limit_short_high_twist           | 2 | Classic | 0.45 |   360.0-> 163.7 |  12 |   0 | 0/0 | 195/0 | PASS FIT/BORDI
+31 | SQUARE         | limit_tall_max_radius            | 4 | Classic | 1.20 |  -360.0->-360.0 |  16 |   0 | 0/0 | 0/0 | PASS FIT/BORDI
+   Tip Radius 47.20 -> 40.00 mm (existing limit); Middle Radius 47.20 -> 45.00 mm (existing limit)
+32 | HEXAGON        | limit_many_shallow_classic       | 10 | Classic | 0.45 |   360.0-> 140.4 |  28 |   0 | 0/0 | 0/0 | PASS FIT/BORDI
+33 | OCTAGON        | limit_many_shallow_petal         | 10 | Petal | 0.80 |  -360.0->-109.8 |  28 |   0 | 0/0 | 1812/1088 | PASS FIT/BORDI
+34 | TWISTED_PRISM  | limit_short_petal                | 3 | Petal | 0.45 |  -360.0->-163.7 |  14 |   0 | 0/0 | 372/0 | PASS FIT/BORDI
+35 | HOURGLASS      | limit_min_clearance_deep         | 10 | Petal | 0.12 |   200.0-> 200.0 |  28 |   0 | 0/0 | 164/4 | PASS FIT/BORDI
+36 | OVAL           | limit_radius_ratio_manual        | 6 | Petal | 0.80 |  -180.0->-180.0 |  20 |   0 | 0/0 | 765/32 | PASS FIT/BORDI
+37 | TRIANGLE       | limit_manual_taper               | 4 | Classic | 0.45 |  -180.0->-180.0 |  16 |   0 | 0/0 | 431/0 | PASS FIT/BORDI
+38 | CONE           | limit_low_depth_high_clearance   | 2 | Petal | 1.20 |     0.0->   0.0 |  12 |   0 | 0/0 | 241/0 | PASS FIT/BORDI
+39 | BARREL         | limit_max_twist_spread           | 7 | Classic | 0.80 |   360.0-> 360.0 |  22 |   0 | 0/0 | 1362/0 | PASS FIT/BORDI
+
+NOTA: i casi limiti aggiuntivi sono esplorativi. Non tutte le combinazioni dei cursori possono essere certificate. I risultati numerici non sono prove fisiche.
+Mantieni Bidirectional Mode ON e calibra True Clearance per la tua stampante. I valori nominali della clearance non sono aumentati automaticamente. Usa il slicer per controllare le mesh e stampa un campione.
+Le forme base sono punti di partenza modificabili: il menu non impedisce modifiche successive potenzialmente problematiche.
+
+DIAGNOSTICA SEAM NUMERICI (grafo di prova):
+Passthrough Studio V5.4 added as a new independent object. Edit controls in Modifier Properties. Turn OFF Assembled Preview before exporting.
+ORIGINAL verts 208112 tris 416224 zero triangles 14 tiny 24 bad edges 0
+ZERO 212 polygon_area 97.33914947509766 edge_lengths [np.float64(0.03821405178459976), np.float64(0.0), np.float64(0.03821405178459976)]
+ZERO 212 polygon_area 97.33914947509766 edge_lengths [np.float64(0.0), np.float64(0.08158040896586675), np.float64(0.08158040896586675)]
+ZERO 212 polygon_area 97.33914947509766 edge_lengths [np.float64(0.012848098749741318), np.float64(0.0), np.float64(0.012848098749741318)]
+ZERO 212 polygon_area 97.33914947509766 edge_lengths [np.float64(0.0), np.float64(0.06111359963978225), np.float64(0.06111359963978225)]
+ZERO 212 polygon_area 97.33914947509766 edge_lengths [np.float64(0.0), np.float64(0.038159270122330384), np.float64(0.038159270122330384)]
+ZERO 112 polygon_area 18.033166885375977 edge_lengths [np.float64(0.0), np.float64(0.03820441695263562), np.float64(0.03820441695263562)]
+VALIDATE False
+CLEANUP_PROBE verts 207512 tris 415024 zero triangles 0 tiny 0 bad edges 0
+VALIDATE False
+Blender 4.3.2
+
+Blender quit
+Error: Not freed memory blocks: 120, total unfreed memory 0.222473 MB
+
+
+CONTROLLO NUOVA OPZIONE CLEAN NUMERICAL SEAMS (grafo finale):
+OFF di default. Merge a 0.000012 mm, separato per ciascun pezzo. Verifica confronto volumi, bordi, triangoli degeneri, collisioni campionate e Print Spacing 7 mm.
+{"shape": "CYLINDER", "enabled": false, "quality": [{"bad_edges": 0, "signed_volume": 14417.311357, "tiny_triangles": 0, "zero_area_triangles": 0}, {"bad_edges": 0, "signed_volume": 39547.294078, "tiny_triangles": 24, "zero_area_triangles": 14}], "counts": [148200, 296396, 208112, 416224]}
+{"shape": "CYLINDER", "enabled": true, "quality": [{"bad_edges": 0, "signed_volume": 14417.311357, "tiny_triangles": 0, "zero_area_triangles": 0}, {"bad_edges": 0, "signed_volume": 39547.294078, "tiny_triangles": 0, "zero_area_triangles": 0}], "counts": [148200, 296396, 207512, 415024], "checks": 18, "failures": [], "print_spacing": 7.000001907348633}
+{"shape": "TWISTED_PRISM", "enabled": false, "quality": [{"bad_edges": 0, "signed_volume": 11302.644632, "tiny_triangles": 0, "zero_area_triangles": 0}, {"bad_edges": 0, "signed_volume": 35206.339286, "tiny_triangles": 394, "zero_area_triangles": 0}], "counts": [69408, 138812, 124164, 248328]}
+{"shape": "TWISTED_PRISM", "enabled": true, "quality": [{"bad_edges": 0, "signed_volume": 11302.644632, "tiny_triangles": 0, "zero_area_triangles": 0}, {"bad_edges": 0, "signed_volume": 35206.339581, "tiny_triangles": 0, "zero_area_triangles": 0}], "counts": [69408, 138812, 123396, 246792], "checks": 16, "failures": [], "print_spacing": 6.999998092651367}
+
+Matrice esplorativa non completata integralmente: ID non eseguiti/conclusi: 8, 17, 23, 26, 29, 40, 41, 42, 43
