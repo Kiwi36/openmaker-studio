@@ -1,1 +1,1 @@
-{"name":"openmaker-studio","version":"0.1.5","private":true,"type":"module","dependencies":{"three":"0.180.0","manifold-3d":"3.3.2"}}
+{"name":"openmaker-studio","version":"0.1.6","private":true,"type":"module","dependencies":{"three":"0.180.0","manifold-3d":"3.3.2"}}

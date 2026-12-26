@@ -6,7 +6,7 @@ const retired=['Diamond Twist','Counter Twist Hex'];
 assert.equal(Object.keys(presets).length,24);
 const scad=readFileSync(new URL('./dist/passthrough-studio.scad',import.meta.url),'utf8');
 const menu=scad.match(/^Design_Preset\s*=.*?\/\/\s*\[([^\]]+)\]/m)[1].split(',');
-assert.deepEqual(menu,['Custom',...Object.keys(presets)]);
+assert.deepEqual(menu,[...Object.keys(presets),...['Cylinder','Cone','Barrel','Hourglass','Triangle','Square','Hexagon','Octagon','Oval','Twisted Prism','Freeform'].map(x=>'Custom '+x)]);
 for(const name of retired){assert(!Object.hasOwn(presets,name));assert(!menu.includes(name))}
 const names=JSON.parse(scad.match(/^recipe_names\s*=\s*(\[.*\]);/m)[1]);
 const values=JSON.parse(scad.match(/^recipe_values\s*=\s*(\[.*\]);/m)[1]);

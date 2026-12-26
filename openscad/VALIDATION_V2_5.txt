@@ -1,0 +1,49 @@
+PASSTHROUGH STUDIO — OPENSCAD / MAKERWORLD 2.5 BETA
+Verifica locale 26 dicembre 2026 • KiwiLab.print
+
+MODIFICA
+Un menu unico sceglie 24 preset originali e 11 basi Custom.
+100% / 0 / Keep design conserva la ricetta iniziale.
+I controlli principali agiscono sulla geometria di ogni design.
+I controlli per i dettagli Petal, Classic e poligoni sono indicati
+esplicitamente come dipendenti dal profilo selezionato.
+I parametri assoluti precedenti restano nascosti per compatibilità CLI.
+Il default è ancora Petal Bloom / Smooth / Balanced / Print.
+Nessuna variazione del motore di accoppiamento, delle ricette,
+delle sette superfici o del Ribbon Cone rinforzato.
+Il codice continua a usare le protezioni di geometria preesistenti:
+una richiesta troppo estrema può essere limitata.
+
+VERIFICA (OpenSCAD 2021.01, locale)
+203 casi CSG completati, 0 errori di compilazione o risultati inattesi:
+- 48 confronti esatti byte per byte (24 preset x Fast e Balanced)
+- 7 confronti esatti con Ribbon Cone e tutte le superfici (Fast)
+- 22 confronti esatti delle 11 basi Custom e dei vecchi input assoluti
+- 72 confronti di modifiche geometriche sui 24 preset
+  (altezza, larghezza, modifiche combinate)
+- 11 modifiche combinate delle basi Custom
+- 19 verifiche di singoli controlli geometrici
+- 24 combinazioni casuali di stress (anche con texture e clearance)
+77 confronti identici. 28 casi hanno emesso avvisi di printability:
+non rappresentano una certificazione di stampabilità e vanno rispettati.
+
+RENDER STL E CONTROLLO TOPOLOGICO
+Fast, Smooth, Print. Quattro configurazioni modificate:
+- Ribbon Cone, H +20%, tip +2 mm, muro +0.5 mm: 24.788 triangoli.
+- Petal Tower, H +15%, twist -25°, tip +1 mm: 32.170 triangoli.
+- Octagon Spool, width +10%, lobi -1: 21.708 triangoli.
+- Custom Cylinder, H +40%, twist +30°: 16.380 triangoli.
+Tutti: 2 componenti connesse, nessun bordo con incidenza diversa da 2,
+nessun triangolo di area zero, volumi positivi.
+
+LIMITI
+I controlli CSG confermano la generazione del modello, non la validità
+di tutti gli STL né l'assenza di collisioni lungo il movimento.
+I quattro STL non sono stati stampati: la resistenza, la fisica
+dell'accoppiamento e tutte le combinazioni non sono certificate.
+Cami ha confermato il funzionamento della generazione v2.5 nella bozza
+MakerWorld dopo la prova dei controlli. Le nuove combinazioni restano
+da verificare con stampe fisiche; la pubblicazione finale non è certificata.
+
+LICENZA
+Il sorgente SCAD conserva integralmente la licenza GPL-3.0-only.

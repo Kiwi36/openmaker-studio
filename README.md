@@ -1,4 +1,4 @@
-# OpenMaker Studio — Passthrough Web v0.1.5
+# OpenMaker Studio — Passthrough Web v0.1.6
 
 A browser-local interactive workbench, based on the Passthrough Studio
 MakerWorld 2.4 beta source. All geometry is computed in a worker by the
@@ -14,13 +14,30 @@ The shipped vendor assets allow offline local hosting without npm install.
 
 ## Export and validation
 Binary STL outputs use millimetres, one or both parts at print spacing.
-Configured SCAD export uses the corrected MakerWorld 2.4 source. STL has no
+Configured SCAD export uses MakerWorld 2.5, with editable presets and direct Custom starting shapes. STL has no
 colour/filament metadata. Designs are saved locally in the browser.
 The Manifold engine checks closed solids, but cannot certify physical
 fit, exact tolerance or minimum wall thickness across all settings.
 Print test pieces and inspect slicer warnings. Beta, not a certified
 manufacturing process. The software renderer gives an orthographic
 approximation, using the exact same triangles as the exported mesh.
+
+## v0.1.6 — editable SCAD presets
+The web geometry, STL exporter, saved designs and Blender add-on are unchanged.
+The standalone OpenSCAD / MakerWorld edition is now v2.5 beta: all 24 named
+presets are editable using relative shape controls, and 11 direct Custom
+starting shapes replace the previous two-step selector. Neutral controls
+keep each existing design unchanged. Legacy absolute settings are hidden
+and retained for configured exports and command-line compatibility.
+Configured browser downloads now select the appropriate direct Custom
+starting shape when necessary. The standalone generator is also available
+from the web export panel. Local testing performed 203 CSG cases, including
+77 byte-identical comparisons with the original v2.4 CSGs. Four edited STL
+layouts rendered two closed components apiece without unmatched edges or
+zero-area triangles. MakerLab v2.5 customizer generation was confirmed
+working by the creator; altered combinations still require fit tests.
+The creator reported a successful physical retest of the reinforced Ribbon Cone.
+See openscad/VALIDATION_V2_5.txt for the tests and limitations.
 
 ## v0.1.5 — reinforced Ribbon Cone
 Physical testing identified brittle upper ends of the default Ribbon Cone
@@ -33,8 +50,9 @@ The default Balanced/Helical Ribs model now has a shell top at 75 mm
 This describes section geometry, not minimum wall thickness or physical
 strength. New default ribbed meshes are two closed solids with no
 significant overlap in the 18-pose motion check at each quality.
-All seven surfaces produce two closed parts in Balanced. Physical
-strength, printability and real sliding fit still need a new test print.
+All seven surfaces produce two closed parts in Balanced. The creator
+reported a successful physical retest on 26 Dec 2026; this is not a
+strength certificate or validation of all custom combinations.
 Old browser-saved Ribbon Cone recipes open as Custom, preserving their
 original geometry; new saves are marked with the recipe revision.
 Printability Check now warns when an actual connected horizontal shell
@@ -114,7 +132,7 @@ The beta software comes without warranty, to the extent permitted by law.
 ## Repository structure
 - `dist/`: browser app, including its offline JavaScript/WASM dependencies.
 - `blender/passthrough_studio/`: Blender add-on v6.0.3 beta source.
-- `openscad/`: standalone MakerWorld OpenSCAD v2.4 beta source.
+- `openscad/`: standalone MakerWorld OpenSCAD v2.5 beta source (v2.4 retained for history).
 - `test-*.mjs` and `tests/`: digital regression scripts and fixtures.
 - `wrangler.jsonc`: Cloudflare Workers Static Assets configuration.
 - `DEPLOYMENT_IT.md`: private preparation and eventual deployment.
@@ -122,4 +140,4 @@ The beta software comes without warranty, to the extent permitted by law.
 
 The web source download bundled in dist contains the web edition's source,
 rather than the separate Blender add-on. No server, API key, or external
-geometry service is needed. The release remains beta; public deployment requires the owner’s approval.
+geometry service is needed. The release remains beta. The project is publicly hosted at https://openmaker-studio.cesaratto-camilla.workers.dev/.
